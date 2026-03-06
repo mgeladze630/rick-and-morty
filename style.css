@@ -1,0 +1,78 @@
+* { box-sizing: border-box; }
+
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f0f0f0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.controls {
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.controls input {
+    padding:8px;
+    font-size:16px;
+    width:200px;
+}
+
+button {
+    padding:10px 20px;
+    font-size:16px;
+    background:#007bff;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+button:hover { background:#0056b3; }
+
+#loading { text-align:center; font-weight:bold; display:none; margin-bottom:16px; }
+
+#charactersContainer {
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    justify-content:center;
+}
+
+.character-card {
+    width:calc(25% - 16px);
+    background:#fafafa;
+    border:1px solid #ddd;
+    border-radius:6px;
+    overflow:hidden;
+    text-align:center;
+    padding-bottom:10px;
+}
+
+.character-card img {
+    width:100%;
+    display:block;
+}
+
+.character-name {
+    font-weight:bold;
+    margin:8px 0 4px;
+}
+
+.character-status {
+    margin:4px 0;
+}
+
+.character-species {
+    color:#555;
+}
